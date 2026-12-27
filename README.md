@@ -188,6 +188,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Benchmarks & Verification
 
 - [Blood Benchmarks](https://github.com/anomalyco/blood-benchmarks) - Standalone reproducible benchmark repository comparing Blood with Rust, C, C++, Go, Zig, and Rattle, including losses and noise disclosures.
+- [Blood Reader iteration probe](https://github.com/bayfitt/blood-reader-iteration) - A measured Rust/Blood comparison of four small Reader text-processing slices, with raw edit-to-test samples and a Linux-only Unicode normalization FFI spike.
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
 - [WebAssembly Benchmarks](https://github.com/anomalyco/blood/blob/dev/bench/wasm/README.md) - Six-workload Blood-versus-Rust freestanding wasm comparison with parity checks, anti-cheat gates, and size accounting.
 
